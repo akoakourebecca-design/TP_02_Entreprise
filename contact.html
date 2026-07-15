@@ -1,0 +1,64 @@
+<DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Assistance Numerique Gabon</title>
+</head>
+<body>
+    
+    <header>
+        <h1>Assistance Numerique Gabon</h1>
+        <nav>
+            <ul> 
+                <li><a href="index.html">Acceuil</a></li>
+                <li><a href="about.html">A propos</a></li>
+                <li><a href="services.html">Nos services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Contactez nous</h2>
+            <p>Une panne d'ordinateur ? Un projet reseau ? Remplissez ce formulaire et nos techniciens vous répondront rapidement.</p>
+
+            <form>
+                <p>
+                    <label for="nom">Nom complet :</label><br>
+                    <input type="text" id=nom" name="nom" required placeholder="votre nom et prenom">
+                </p>
+
+                <p>
+                    <label for="emai">Adresse e-mail :</label><br>
+                    <input type="email" id="email" name="emai" required placeholder="votre.adresse@email.com">
+                </p>
+
+                <p>
+                    <label for="sujet">Sujet de votre demande :</label><br>
+                    <select id="sujet" name="Sujet">
+                        <option value="depannage">Depannage informatique</option>
+                        <option value="reseau">Installation reseau</option>
+                        <option value="formation">Besoin d'une formation</option>
+                        <option value="autre">Autre demande</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="message">Votre message :</label><br>
+                    <textarea id="message" name="message" rows="5" required placeholder="Decrivez votre probleme ici..."></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Envoyez le message</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Assistance Numerique Gabon. Tous droits reserves.</p>
+    </footer>
+
+</body>
+</html>
